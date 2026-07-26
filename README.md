@@ -2,6 +2,11 @@
 
 Jogo de RPG em texto para terminal desenvolvido em Python, aplicando conceitos de Programação Orientada a Objetos.
 
+## 👥 Autores
+
+Guilherme - [@guilhermeduarte1-maker](https://github.com/guilhermeduarte1-maker)
+João Gabriel - [@joaog139](https://github.com/joaog139)
+
 ## Conceitos Aplicados
 - Modularização
 - Encapsulamento
