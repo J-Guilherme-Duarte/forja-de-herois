@@ -4,7 +4,7 @@ Jogo de RPG em texto para terminal desenvolvido em Python, aplicando conceitos d
 
 ## Autores
 
-Guilherme - [@guilhermeduarte1-maker](https://github.com/guilhermeduarte1-maker)
+Guilherme - [@J-Guilherme-Duarte](https://github.com/J-Guilherme-Duarte)
 João Gabriel - [@joaog139](https://github.com/joaog139)
 
 ## Conceitos Aplicados
